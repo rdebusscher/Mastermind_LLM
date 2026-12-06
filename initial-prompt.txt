@@ -1,0 +1,17 @@
+I want to experiment with creating a kind of LLM that can play mastermind.
+
+Mastermind game: CodeMaker chooses 4 different numbers between 1 and 6 (both included) and defines a random order for them (like 3 2 5 1)
+The player needs to guess the numbers and gets feedback from the CodeMaker by receiving pins (a black pin means a digit is correct and on the right place. White pin, a number is correct nut not in the right place)
+
+The computer uses a custom created LLM to play against the computer. The LLM is a kind of LLM and inspiration can be taken from this git repo https://github.com/w3cj/how-llms-work/tree/main/src.
+
+The code must be in Kotlin, the project is precreated (Maven)
+
+There must be a program (CLI) to train the LLM
+There must be a program to test the LLM with feedback in how many steps it guessed the code
+There must be a UI, using Kotlin Compose to play against the computer.
+
+
+First analyse these requirements and create a plan to implement it (store the plan as documents in the directory src/planning
+
+Ask additional questions if needed.

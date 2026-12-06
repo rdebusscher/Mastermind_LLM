@@ -1,0 +1,5 @@
+Create shell scripts and a single jar to execute programs easier and faster.
+
+Based on the observation that the (training accuracy) leveled off at 70 - 75%, the question was asked how this came. And LLM came up with the improvement plan in document 6.
+
+But training is now again really slow `Training finished in 2219.19s.` but looking at CPU usage during training I see it is single threaded. Analyse and write a document (document 7) to make the training multi-threaded if possible
